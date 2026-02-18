@@ -53,7 +53,7 @@ export default function GooglePhotosPage() {
         album_id: album.id,
         title: album.title,
       });
-      setImported((prev) => new Set([...prev, album.id]));
+      setImported((prev) => new Set([...Array.from(prev), album.id]));
     } catch (e) {
       console.error(e);
     } finally {
